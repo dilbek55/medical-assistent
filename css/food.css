@@ -1,0 +1,46 @@
+.menu__cards {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.menu__card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background-color: #f7f7f7;
+  padding: 0 20px;
+  border-radius: 6px;
+  transition: all 0.5s linear;
+}
+.menu__card:hover {
+  background-color: #130f40;
+}
+.menu__left > img {
+  height: 100px;
+}
+.menu__price {
+  color: #27ae60;
+}
+.menu__card:hover .menu__title {
+  color: #fff;
+}
+/* Categorey */
+.category__cards {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.category__card {
+  padding: 0 20px;
+  border-radius: 6px;
+  transition: all 0.5s linear;
+  background-color: #f7f7f7;
+}
+.category__card:hover {
+  background-color: #27ae60;
+}
+.category__card:hover > h3 {
+  color: #fff;
+}
